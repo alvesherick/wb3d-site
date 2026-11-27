@@ -11,7 +11,6 @@
 </head>
 <body>
     <script>
-        // Se o visitante já escolheu o tema claro, aplica antes da página aparecer
         if (localStorage.getItem("tema") == "claro") {
             document.body.classList.add("claro");
         }
@@ -41,7 +40,7 @@
         </nav>
     </header>
 
-    <!-- VLibras (acessibilidade em Libras) -->
+    <!-- VLibras -->
     <div vw class="enabled">
         <div vw-access-button class="active"></div>
         <div vw-plugin-wrapper>
