@@ -407,7 +407,7 @@ legend { padding: 0 8px; font-weight: bold; font-size: 15px; }
 label { display: block; margin-top: 10px; margin-bottom: 3px; font-size: 13px; }
 label.required::after { content: " *"; }
 
-input[type="text"], input[type="number"], select, textarea {
+input[type="text"], input[type="tel"], input[type="number"], select, textarea {
     display: block;
     width: 100%;
     padding: 9px 10px;
@@ -429,6 +429,11 @@ form button {
     border-radius: 10px;
     transition: 0.3s;
 }
+.contador, .nota_form {
+    margin: 4px 0 0 0;
+    font-size: 12px;
+}
+.nota_form { margin-top: 10px; }
 
 /* ---------- Rodapé ---------- */
 footer {
@@ -519,6 +524,8 @@ input[type="text"], input[type="number"], select, textarea {
 }
 form button { background-color: #FFFFFF; color: #2A1170; border-color: #FFFFFF; }
 form button:hover { background-color: #D9CCFF; border-color: #D9CCFF; }
+.contador, .nota_form { color: #C9BEEE; }
+.contador.excedeu { color: #FF9C9C; font-weight: bold; }
 
 /* rodapé */
 footer { background-color: #150F2A; border-top-color: #3A2A6E; }
@@ -593,13 +600,15 @@ body.claro .redes a:hover { color: #4A1F97; }
 body.claro fieldset { background-color: #FFFFFF; border-color: #E0D8FA; }
 body.claro legend { color: #250D5E; }
 body.claro label.required::after { color: #5A32B5; }
-body.claro input[type="text"], body.claro input[type="number"], body.claro select, body.claro textarea {
+body.claro input[type="text"], body.claro input[type="tel"], body.claro input[type="number"], body.claro select, body.claro textarea {
     background-color: #FFFFFF;
     color: #250D5E;
     border-color: #8B77C9;
 }
 body.claro form button { background-color: #4A1F97; color: #FFFFFF; border-color: #4A1F97; }
 body.claro form button:hover { background-color: #5E2FB8; border-color: #5E2FB8; }
+body.claro .contador, body.claro .nota_form { color: #443B68; }
+body.claro .contador.excedeu { color: #B3261E; font-weight: bold; }
 
 /* rodapé */
 body.claro footer { background-color: #EFEAFC; border-top-color: #E0D8FA; }

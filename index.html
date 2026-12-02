@@ -216,7 +216,7 @@
                         <div>
                             <p class="etiqueta">CONTATO</p>
                             <h2>Tem uma ideia? Vamos conversar</h2>
-                            <p class="subtitulo">Peça seu orçamento sem compromisso, pelo WhatsApp ou pelo formulário.</p>
+                            <p class="subtitulo">Peça seu orçamento sem compromisso, diretamente pelo WhatsApp ou detalhando no formulário.</p>
                         </div>
                         <div class="contato_logo">
                             <img src="img/logo-wb3d.png" alt="Logo da WB3D: Escaneamento, Impressões e Modelagens">
@@ -234,8 +234,8 @@
                             <label class="required" for="nome">Nome</label>
                             <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
 
-                            <label class="required" for="contato">WhatsApp ou e-mail</label>
-                            <input type="text" name="contato" id="contato" placeholder="Como podemos falar com você?" required>
+                            <label class="required" for="contato">Telefone (WhatsApp)</label>
+                            <input type="tel" name="contato" id="contato" placeholder="(11) 99999-9999" autocomplete="tel" pattern="[0-9 \(\)+\-]{10,20}" title="Digite o telefone com DDD. Exemplo: (11) 99999-9999" required>
 
                             <label for="tipo">Tipo de peça</label>
                             <select name="tipo" id="tipo">
@@ -244,14 +244,15 @@
                                 <option>Brindes personalizados</option>
                                 <option>Peças técnicas</option>
                             </select>
-
+                            
                             <label for="quantidade">Quantidade de peças</label>
                             <input type="number" name="quantidade" id="quantidade" placeholder="Ex.: 50">
 
-                            <label for="ideia">Descreva sua ideia</label>
+                            <label for="ideia">Descreva sua ideia (até 50 palavras)</label>
                             <textarea name="ideia" id="ideia" rows="4" placeholder="Conte o que você precisa"></textarea>
+                            <p class="contador" id="contador_ideia">0 de 50 palavras</p>
 
-                            <button type="submit">Enviar pedido</button>
+                            <button type="submit">Enviar pelo WhatsApp</button>
                         </fieldset>
                     </form>
                 </div>
